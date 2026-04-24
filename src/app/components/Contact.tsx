@@ -285,20 +285,20 @@ const Contact: FC<ContactProps> = () => {
                 <div className="flex items-center gap-4">
                   <Mail className="text-indigo-600 w-6 h-6" />
                   <a
-                    href="mailto:hanzalakhan6226@gmail.com"
+                    href="mailto:aabdulahad142@gmail.com"
                     className="font-medium hover:text-indigo-600 transition"
                   >
-                    hanzalakhan6226@gmail.com
+                    aabdulahad142@gmail.com
                   </a>
                 </div>
 
                 <div className="flex items-center gap-4">
                   <Phone className="text-indigo-600 w-6 h-6" />
                   <a
-                    href="tel:+923203066496"
+                    href="tel:+923141030935"
                     className="font-medium hover:text-indigo-600 transition"
                   >
-                    032-03066496
+                    0314-1030935
                   </a>
                 </div>
 
@@ -311,14 +311,14 @@ const Contact: FC<ContactProps> = () => {
 
             <div className="flex items-center gap-5 mt-10">
               <a
-                href="https://github.com/aiwithhanzalakhan"
+                href="https://github.com/AbdulAhad50/"
                 target="_blank"
                 className="p-3 bg-white/20 hover:bg-white/30 rounded-full transition"
               >
                 <Github className="w-6 h-6 text-white" />
               </a>
               <a
-                href="https://www.linkedin.com/in/hanzala-khan-dev/"
+                href="https://www.linkedin.com/in/aa-abdulahad/"
                 target="_blank"
                 className="p-3 bg-white/20 hover:bg-white/30 rounded-full transition"
               >

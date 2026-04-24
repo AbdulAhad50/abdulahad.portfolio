@@ -22,14 +22,7 @@ const skills = [
     tech: ["Figma", "Framer Motion", "GSAP", "Adobe XD"],
     gradient: "from-pink-400/20 to-pink-600/10",
   },
-  {
-    title: "Cloud & Deployment",
-    icon: <Cloud className="w-9 h-9 text-purple-400" />,
-    description:
-      "Deploying high-performance applications with platforms like Vercel and optimizing for scalability.",
-    tech: ["Vercel", "AWS", "Netlify", "CI/CD"],
-    gradient: "from-purple-400/20 to-purple-600/10",
-  },
+  
   {
     title: "Performance & Optimization",
     icon: <Zap className="w-9 h-9 text-yellow-400" />,
@@ -43,7 +36,7 @@ const skills = [
     icon: <Code className="w-9 h-9 text-indigo-400" />,
     description:
       "Writing clean, maintainable, and efficient code in modern languages such as JavaScript and TypeScript.",
-    tech: ["JavaScript", "TypeScript", "Python", "C++"],
+    tech: ["JavaScript", "TypeScript"],
     gradient: "from-indigo-400/20 to-indigo-600/10",
   },
 ];
